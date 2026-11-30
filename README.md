@@ -266,3 +266,8 @@ Code is [MIT licensed](LICENSE). Anima branding and character artwork have separ
 
 Anima Brain is built by [Jun Yu Chen (@spearsheep)](https://github.com/spearsheep) and
 [@kayllla](https://github.com/kayllla).
+
+## Acknowledgments
+
+Special thanks to [@memozhang221](https://github.com/memozhang221), Brian Liu, and
+Simon Pan for their support and dedication to Anima's user growth and operations.

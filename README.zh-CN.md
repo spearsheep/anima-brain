@@ -257,3 +257,7 @@ companion --db ./output/host/brain.sqlite3 host-package ./output/hosts
 ## 作者
 
 Anima Brain 由 [Jun Yu Chen（@spearsheep）](https://github.com/spearsheep) 和 [@kayllla](https://github.com/kayllla) 共同开发。
+
+## 致谢
+
+感谢 [@memozhang221](https://github.com/memozhang221)、Brian Liu 和 Simon Pan 在 Anima 用户增长与运营方面的支持与奉献。

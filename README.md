@@ -67,6 +67,8 @@ The 4K presentation contains the provider's native-resolution avatar stream.
 
 ## Quickstart
 
+Want to try the memory and continuity flow before cloning? You can [try Anima Brain's memory and continuity conversation online](https://socialistic.ai/en/skill/anima-brain-b76b2a?utm_source=github&utm_medium=readme&utm_campaign=20261213-recent-fortune-companion-apps&utm_content=hyperlink) in your browser without local setup or an API key.
+
 With Python 3.11+ and SQLite FTS5, clone the repository and run the offline example:
 
 ```bash

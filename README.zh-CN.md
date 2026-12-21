@@ -61,6 +61,8 @@ Anima Brain 为此提供 **持久记忆、角色设定和情绪连续性**。你
 
 ## 快速开始
 
+想先体验再本地安装？可以直接在浏览器中[在线试跑 Anima Brain 的记忆与连续对话流程](https://socialistic.ai/zh/skill/anima-brain-b76b2a?utm_source=github&utm_medium=readme&utm_campaign=20261213-recent-fortune-companion-apps&utm_content=hyperlink)，无需配置本地环境或个人 API key。
+
 需要 Python 3.11+，以及支持 FTS5 的 SQLite。先下载仓库，再运行离线示例：
 
 ```bash
